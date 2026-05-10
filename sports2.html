@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Faustus TV</title>
+    <style>
+      body {
+        margin: 0;
+        background: #050505;
+        color: #fff;
+        font-family: 'Segoe UI', Roboto, sans-serif;
+        padding: 90px 5% 40px
+      }
+
+      header {
+        position: fixed;
+        top: 0;
+        left: 0;
+        right: 0;
+        height: 70px;
+        background: #000;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        z-index: 1000;
+        border-bottom: 1px solid #1a1a1a
+      }
+
+      .header-title {
+        font-size: 28px;
+        font-weight: 900;
+        letter-spacing: 2px;
+        color: red;
+        text-transform: uppercase
+      }
+
+      .back-btn {
+        position: absolute;
+        left: 20px;
+        width: 40px;
+        height: 40px;
+        background: #111;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border: 1px solid #333;
+        text-decoration: none
+      }
+
+      .back-btn svg {
+        width: 20px;
+        height: 20px;
+        fill: #fff
+      }
+
+      .section-title {
+        font-size: 18px;
+        margin: 20px 0 20px;
+        color: #fff;
+        background: #111;
+        padding: 8px 12px;
+        border-right: 4px solid red;
+        border-radius: 6px;
+        font-weight: 700;
+        display: inline-block;
+        box-shadow: 0 0 6px rgba(0, 0, 0, .4)
+      }
+
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+        gap: 20px
+      }
+
+      .channel-link {
+        text-decoration: none;
+        color: inherit
+      }
+
+      .card {
+        position: relative;
+        border-radius: 12px;
+        overflow: hidden;
+        aspect-ratio: 16/9;
+        background: #111;
+        transition: .4s;
+        border: 1px solid #222
+      }
+
+      .card:hover {
+        transform: scale(1.05);
+        border-color: red
+      }
+
+      .card img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        /* السطوع 1 يعني الصورة أصلية وواضحة */
+        filter: brightness(1); 
+      }
+
+      .card-name-wrapper {
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        background: linear-gradient(transparent, rgba(0,0,0,0.9));
+        padding: 15px 10px 8px;
+        display: flex;
+        flex-direction: row-reverse;
+        align-items: center;
+        gap: 8px;
+      }
+
+      .card-name-text {
+        font-size: 13px;
+        font-weight: 700;
+        text-shadow: 1px 1px 2px #000;
+      }
+
+      .dot {
+        width: 6px;
+        height: 6px;
+        background: red;
+        border-radius: 50%;
+        box-shadow: 0 0 8px red;
+        animation: pulse 1.5s infinite
+      }
+
+      @keyframes pulse {
+        0% { transform: scale(1); opacity: 1 }
+        50% { transform: scale(1.3); opacity: .5 }
+        100% { transform: scale(1); opacity: 1 }
+      }
+
+      @media(max-width:480px) {
+        .grid {
+          grid-template-columns: 1fr 1fr;
+          gap: 12px
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <a href="go:HOM" class="back-btn">
+        <svg viewBox="0 0 24 24">
+          <path d="M20,11V13H8L13.5,18.5L12.08,19.92L4.16,12L12.08,4.08L13.5,5.5L8,11H20Z" ></path>
+        </svg>
+      </a>
+      <div class="header-title">FAUSTUS</div>
+    </header>
+
+    <div class="section-title">قنوات عالمية منوعة</div>
+
+    <div class="grid">
+      
+      <a href="#" onclick="location.href='go:b1'; return false;" class="channel-link">
+  <div class="card">
+    <img src="https://k.top4top.io/p_3740t5o161.png">
+    <div class="card-name-wrapper">
+      <span class="card-name-text">bein1</span>
+      <span class="dot"></span>
+    </div>
+  </div>
+</a>
+
+
+      <a href="b2" class="channel-link">
+        <div class="card">
+          <img src="https://k.top4top.io/p_3740t5o161.png">
+          <div class="card-name-wrapper"><span class="card-name-text">bein2</span><span class="dot"></span></div>
+        </div>
+      </a>
+
+      <a href="b3" class="channel-link">
+        <div class="card">
+          <img src="https://h.top4top.io/p_37799alvv0.jpeg">
+          <div class="card-name-wrapper"><span class="card-name-text">NRT</span><span class="dot"></span></div>
+        </div>
+      </a>
+
+      <a href="رابط_IRIB3" class="channel-link">
+        <div class="card">
+          <img src="https://up6.cc/2026/05/177815446282491.png">
+          <div class="card-name-wrapper"><span class="card-name-text">IRIB3</span><span class="dot"></span></div>
+        </div>
+      </a>
+
+      <a href="رابط_sports1" class="channel-link">
+        <div class="card">
+          <img src="https://up6.cc/2026/05/177834323439771.jpg">
+          <div class="card-name-wrapper"><span class="card-name-text">sports 1</span><span class="dot"></span></div>
+        </div>
+      </a>
+
+      <a href="رابط_sports2" class="channel-link">
+        <div class="card">
+          <img src="https://up6.cc/2026/05/177834300389751.jpeg">
+          <div class="card-name-wrapper"><span class="card-name-text">sports 2</span><span class="dot"></span></div>
+        </div>
+      </a>
+
+      <a href="رابط_sports3" class="channel-link">
+        <div class="card">
+          <img src="https://up6.cc/2026/05/177834300399493.jpg">
+          <div class="card-name-wrapper"><span class="card-name-text">Sports 3</span><span class="dot"></span></div>
+        </div>
+      </a>
+
+      <a href="رابط_thmanyah1" class="channel-link">
+        <div class="card">
+          <img src="https://l.top4top.io/p_3761l3qk51.png">
+          <div class="card-name-wrapper"><span class="card-name-text">thmanyah 1</span><span class="dot"></span></div>
+        </div>
+      </a>
+
+      <a href="رابط_thmanyah2" class="channel-link">
+        <div class="card">
+          <img src="https://k.top4top.io/p_3761948v40.png">
+          <div class="card-name-wrapper"><span class="card-name-text">thmanyah 2</span><span class="dot"></span></div>
+        </div>
+      </a>
+
+      <a href="رابط_thmanyah3" class="channel-link">
+        <div class="card">
+          <img src="https://a.top4top.io/p_3761vv1th0.png">
+          <div class="card-name-wrapper"><span class="card-name-text">thmanyah 3</span><span class="dot"></span></div>
+        </div>
+      </a>
+
+      <a href="رابط_Iraqi" class="channel-link">
+        <div class="card">
+          <img src="https://d.top4top.io/p_3761r54vt1.jpg">
+          <div class="card-name-wrapper"><span class="card-name-text">Iraqi</span><span class="dot"></span></div>
+        </div>
+      </a>
+
+      <a href="رابط_AD1" class="channel-link">
+        <div class="card">
+          <img src="https://d.top4top.io/p_3761c89vu1.png">
+          <div class="card-name-wrapper"><span class="card-name-text">Abu Dhabi 1</span><span class="dot"></span></div>
+        </div>
+      </a>
+
+      <a href="رابط_AD2" class="channel-link">
+        <div class="card">
+          <img src="https://d.top4top.io/p_3761c89vu1.png">
+          <div class="card-name-wrapper"><span class="card-name-text">Abu Dhabi 2</span><span class="dot"></span></div>
+        </div>
+      </a>
+
+      <a href="رابط_FIFA" class="channel-link">
+        <div class="card">
+          <img src="https://up6.cc/2026/05/177836490113991.jpg">
+          <div class="card-name-wrapper"><span class="card-name-text">FiFa</span><span class="dot"></span></div>
+        </div>
+      </a>
+
+      <a href="رابط_adman" class="channel-link">
+        <div class="card">
+          <img src="https://up6.cc/2026/05/17783719855481.jpg">
+          <div class="card-name-wrapper"><span class="card-name-text">adman</span><span class="dot"></span></div>
+        </div>
+      </a>
+
+    </div>
+  </body>
+</html>
